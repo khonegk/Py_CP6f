@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+:root { font-family: Inter, Arial, sans-serif; color: #24221d; background: #f7f5ef; font-synthesis: none; }
+body { margin: 0; min-width: 320px; }
+button { border: 0; border-radius: 9px; padding: 11px 15px; color: white; background: #8a5a32; font: inherit; cursor: pointer; }
+button:hover:not(:disabled) { background: #704725; }
+button:disabled { opacity: .48; cursor: not-allowed; }
+.app-shell { max-width: 1160px; margin: 0 auto; padding: 48px 24px; }
+.topbar { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+h1 { margin: 4px 0; font-size: clamp(32px, 5vw, 48px); letter-spacing: -1.5px; }
+h2 { margin: 5px 0 18px; font-size: 21px; }
+.eyebrow { color: #8a765f; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; }
+.intro { color: #756d62; margin: 12px 0 30px; }
+.connection { display: flex; align-items: center; gap: 9px; color: #655e55; font-size: 14px; }
+.dot { width: 9px; height: 9px; border-radius: 50%; background: #bf6d4a; }
+.dot.online { background: #4a9b69; }
+.dashboard-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+.card { background: white; border: 1px solid #ece8df; border-radius: 15px; padding: 22px; box-shadow: 0 7px 22px #3225130a; }
+.expense-form { display: grid; gap: 13px; }
+.expense-form label { display: grid; gap: 7px; color: #655e55; font-size: 13px; }
+input, select { width: 100%; border: 1px solid #e4ded2; border-radius: 8px; padding: 11px; background: white; color: #30291f; font: inherit; }
+input:focus, select:focus { outline: 2px solid #d5b28a; border-color: #a77a4e; }
+.expense-list, .activity-list { display: grid; gap: 10px; }
+.expense { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 13px; border: 1px solid #f0ece4; border-radius: 10px; }
+.expense-info { display: grid; gap: 6px; }
+.expense-info strong { font-size: 14px; }
+.expense-info span, .muted { color: #8a8175; font-size: 12px; }
+.expense-amount { white-space: nowrap; color: #684728; font-size: 14px; }
+.total { margin: 4px 0 8px; color: #684728; font-size: 34px; font-weight: 700; letter-spacing: -1px; }
+.activity { padding: 12px; border-radius: 9px; background: #f8f5ef; color: #5e5142; font-size: 13px; line-height: 1.5; }
+time { display: block; margin-top: 6px; color: #948a7e; font-size: 11px; }
+.error { padding: 12px 15px; border-radius: 9px; color: #8d352d; background: #fcebea; }
+@media (max-width: 700px) { .dashboard-grid { grid-template-columns: 1fr; } .topbar { align-items: flex-start; flex-direction: column; } .app-shell { padding: 32px 18px; } }
